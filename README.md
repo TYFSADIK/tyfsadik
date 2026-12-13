@@ -76,6 +76,21 @@ GNOME Shell or Plasma, and checks the uninstall brings every setting back.
 </td>
 </tr>
 <tr>
+<td colspan="2" valign="top">
+<a href="https://github.com/TYFSADIK/daru"><img src="https://raw.githubusercontent.com/TYFSADIK/daru/main/docs/screenshot-world.png" alt="Daru's World view: a live 3D globe of flights, satellites and weather inside the SIEM" /></a>
+
+**[Daru](https://github.com/TYFSADIK/daru)**
+
+A self-hosted SIEM and home security console in one Go binary plus ClickHouse: pipe-language log
+search, dashboards, alerts, incident triage, syslog and packet capture, plus a live 3D World view
+behind its login, Wi-Fi analysis with 24 tools, 59 recon tools, AI agents on local models with a
+spending cap, and a control center that installs and updates everything. No cloud, no API keys.
+
+`Go` `ClickHouse` `tshark` `Suricata` `Ollama` `Docker` `Linux` `Windows` `macOS`
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/TYFSADIK/mobile-chrome-adblock"><img src="https://raw.githubusercontent.com/TYFSADIK/mobile-chrome-adblock/main/docs/img/banner.png" alt="Mobile Chrome AdBlock" /></a>
 
@@ -258,7 +273,7 @@ vLLM reads event types right 92.4% of the time against 64.8% for keyword rules.
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [Daru: Self-Hosted Log Analytics and SIEM](https://tyfsadik.org/work/infrastructure/daru.html) | Open-source SIEM in one Go binary plus ClickHouse: pipe-language log search, dashboards, alerts, incident triage, syslog, an append-only audit trail and live packet capture ([source](https://github.com/TYFSADIK/daru)) | Go, ClickHouse, tshark, Docker |
+| [Daru: Self-Hosted Log Analytics and SIEM](https://tyfsadik.org/work/infrastructure/daru.html) | Open-source SIEM in one Go binary plus ClickHouse: pipe-language log search, dashboards, alerts, incident triage, syslog, an append-only audit trail, live packet capture, a 3D World view, Wi-Fi analysis and AI agents ([source](https://github.com/TYFSADIK/daru)) | Go, ClickHouse, tshark, Suricata, Docker |
 | [OSINT Recon Dashboard](https://github.com/TYFSADIK/osint-recon-dashboard) | FastAPI dashboard wrapping 22 security and recon tools with SQLite storage | Python, FastAPI, SQLite |
 | [Automated SOC Pipeline](https://tyfsadik.org/blog/labs/security/automated-soc-pipeline.html) | Wazuh detections into TheHive with MISP enrichment, MITRE ATT&CK-tagged rules and automated active response | Wazuh, TheHive, Cortex, MISP |
 | Active Directory Threat Hunting Lab | AD forest instrumented with Sysmon and Splunk; hunted Kerberoasting, PtH and Golden Ticket; PtH detected in 2 minutes | BloodHound, Sysmon, Splunk |
@@ -291,6 +306,7 @@ vLLM reads event types right 92.4% of the time against 64.8% for keyword rules.
 | [TaxGlobe](https://github.com/TYFSADIK/taxglobe) | Multi-jurisdiction tax calculator with real-time federal and provincial breakdowns | JavaScript |
 | [Wonder Learning](https://github.com/TYFSADIK/wonder-learning) | E-learning platform with course listings and embedded video | JavaScript |
 | [Depot Gato](https://github.com/TYFSADIK/depot-gato) | 2D tower defense game in Godot with wave spawning and pixel art | Godot, GDScript |
+| [Crown Shisha](https://crownshisha.ca/) | 17-page site for a Toronto shisha catering business: flavour menu, package planner, booking form, video, schema.org data and llms.txt for AI assistants ([write-up](https://tyfsadik.org/work/web-development/crown-shisha), [source](https://github.com/TYFSADIK/crown-shisha)) | Python, HTML, CSS, JavaScript |
 | [GTA High Glass](https://github.com/TYFSADIK/GTA_High_glass) | Glass and glazing contractor site with a filterable project gallery and quote form | HTML, CSS Grid |
 | [Hakimi Fruits](https://github.com/TYFSADIK/HakimiFruit) | Produce business site with seasonal highlights and order inquiry form | HTML, CSS, JavaScript |
 | HomeBound Aisha | Cleaning service site with pricing tiers and an accessible, validated enquiry form | HTML, CSS, JavaScript |
