@@ -76,6 +76,36 @@ GNOME Shell or Plasma, and checks the uninstall brings every setting back.
 </td>
 </tr>
 <tr>
+<td colspan="2" valign="top">
+<a href="https://github.com/TYFSADIK/daru"><img src="https://raw.githubusercontent.com/TYFSADIK/daru/main/docs/screenshot-world.png" alt="Daru's World view: a live 3D globe of flights, satellites and weather inside the SIEM" /></a>
+
+**[Daru](https://github.com/TYFSADIK/daru)**
+
+A self-hosted SIEM and home security console in one Go binary plus ClickHouse: pipe-language log
+search, dashboards, alerts, incident triage, syslog and packet capture, plus a live 3D World view
+behind its login, Wi-Fi analysis with 24 tools, 59 recon tools, AI agents on local models with a
+spending cap, and a control center that installs and updates everything. No cloud, no API keys.
+
+`Go` `ClickHouse` `tshark` `Suricata` `Ollama` `Docker` `Linux` `Windows` `macOS`
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+<a href="https://model.tyfsadik.org/"><img src="https://tyfsadik.org/images/projects/model-vault.jpg" alt="Model Vault: the home page with the headline Open weights, one click away, a search box for every open model and the live vault showing what is hosted" /></a>
+
+**[Model Vault](https://model.tyfsadik.org/)** &nbsp;·&nbsp; [how I built it](https://tyfsadik.org/work/infrastructure/model-vault)
+
+A free mirror of open weight AI models that I host at model.tyfsadik.org: no account and no paywall,
+resumable downloads, a torrent with an HTTPS web seed for every model, SHA-256 checks against the
+publisher's files, a guide to which models fit your GPU, Mac or DGX Spark, install guides for every
+system, and an admin portal that pulls models from Hugging Face and NVIDIA's build catalog.
+
+`Python` `FastAPI` `SQLite` `nginx` `Cloudflare Tunnel` `BitTorrent` `aria2` `JavaScript`
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/TYFSADIK/mobile-chrome-adblock"><img src="https://raw.githubusercontent.com/TYFSADIK/mobile-chrome-adblock/main/docs/img/banner.png" alt="Mobile Chrome AdBlock" /></a>
 
@@ -247,6 +277,7 @@ vLLM reads event types right 92.4% of the time against 64.8% for keyword rules.
 
 | Project | What it is | Stack |
 | --- | --- | --- |
+| [Model Vault: Open AI Model Mirror](https://tyfsadik.org/work/infrastructure/model-vault) | A free mirror of open weight AI models at [model.tyfsadik.org](https://model.tyfsadik.org/): a managed download queue from Hugging Face, torrents with a web seed, SHA-256 checks, a hardware and VRAM guide, install guides and an admin portal | Python, FastAPI, SQLite, nginx, aria2 |
 | [7-Node Bare-Metal Kubernetes Cluster](https://tyfsadik.org/work/infrastructure/kubernetes-infrastructure.html) | Production K8s on 3 desktops and 4 laptops: VLAN-segmented networking, NetworkPolicy, MetalLB, 3x-replicated Longhorn storage, full observability | Kubernetes, Calico, MetalLB, Longhorn, Prometheus, Grafana |
 | [Proxmox VE Zero-Trust Private Cloud](https://tyfsadik.org/work/infrastructure/proxmox-zero-trust.html) | 3-node HA cluster on Ceph, four trust-tiered VLANs, zero public ingress via Cloudflare Tunnel with Tailscale fallback | Proxmox VE, Ceph, Cloudflare Tunnel, Tailscale, ZFS |
 | [TYF-AI: Local AI Security Platform](https://tyfsadik.org/work/infrastructure/tyf-ai-platform.html) | Hardened llama.cpp and CUDA inference behind authenticated Caddy, per-model Firejail sandboxing, pinned weights; 50+ concurrent queries under 2 s | llama.cpp, CUDA, Caddy, Firejail |
@@ -258,7 +289,7 @@ vLLM reads event types right 92.4% of the time against 64.8% for keyword rules.
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [Daru: Self-Hosted Log Analytics and SIEM](https://tyfsadik.org/work/infrastructure/daru.html) | Open-source SIEM in one Go binary plus ClickHouse: pipe-language log search, dashboards, alerts, incident triage, syslog, an append-only audit trail and live packet capture ([source](https://github.com/TYFSADIK/daru)) | Go, ClickHouse, tshark, Docker |
+| [Daru: Self-Hosted Log Analytics and SIEM](https://tyfsadik.org/work/infrastructure/daru.html) | Open-source SIEM in one Go binary plus ClickHouse: pipe-language log search, dashboards, alerts, incident triage, syslog, an append-only audit trail, live packet capture, a 3D World view, Wi-Fi analysis and AI agents ([source](https://github.com/TYFSADIK/daru)) | Go, ClickHouse, tshark, Suricata, Docker |
 | [OSINT Recon Dashboard](https://github.com/TYFSADIK/osint-recon-dashboard) | FastAPI dashboard wrapping 22 security and recon tools with SQLite storage | Python, FastAPI, SQLite |
 | [Automated SOC Pipeline](https://tyfsadik.org/blog/labs/security/automated-soc-pipeline.html) | Wazuh detections into TheHive with MISP enrichment, MITRE ATT&CK-tagged rules and automated active response | Wazuh, TheHive, Cortex, MISP |
 | Active Directory Threat Hunting Lab | AD forest instrumented with Sysmon and Splunk; hunted Kerberoasting, PtH and Golden Ticket; PtH detected in 2 minutes | BloodHound, Sysmon, Splunk |
@@ -274,6 +305,7 @@ vLLM reads event types right 92.4% of the time against 64.8% for keyword rules.
 | Cloud Storage | Nextcloud, MariaDB, Docker | `cloud.tyfsadik.org` |
 | Photo Management | Immich, PostgreSQL, ML face recognition | `photo.tyfsadik.org` |
 | Wiki Mirror | Kiwix, full Wikipedia mirror | `wiki.tyfsadik.org` |
+| Model Vault | Open weight AI model mirror, FastAPI, nginx, torrents | `model.tyfsadik.org` |
 | DNS | Pi-hole and Unbound, recursive resolution | Internal |
 | Email | Postfix, Dovecot and DKIM | `@tyfsadik.org` |
 | OSINT Dashboard | FastAPI with 22 security tools | `osint.tyfsadik.org` |
@@ -291,6 +323,7 @@ vLLM reads event types right 92.4% of the time against 64.8% for keyword rules.
 | [TaxGlobe](https://github.com/TYFSADIK/taxglobe) | Multi-jurisdiction tax calculator with real-time federal and provincial breakdowns | JavaScript |
 | [Wonder Learning](https://github.com/TYFSADIK/wonder-learning) | E-learning platform with course listings and embedded video | JavaScript |
 | [Depot Gato](https://github.com/TYFSADIK/depot-gato) | 2D tower defense game in Godot with wave spawning and pixel art | Godot, GDScript |
+| [Crown Shisha](https://crownshisha.ca/) | 17-page site for a Toronto shisha catering business: flavour menu, package planner, booking form, video, schema.org data and llms.txt for AI assistants ([write-up](https://tyfsadik.org/work/web-development/crown-shisha), [source](https://github.com/TYFSADIK/crown-shisha)) | Python, HTML, CSS, JavaScript |
 | [GTA High Glass](https://github.com/TYFSADIK/GTA_High_glass) | Glass and glazing contractor site with a filterable project gallery and quote form | HTML, CSS Grid |
 | [Hakimi Fruits](https://github.com/TYFSADIK/HakimiFruit) | Produce business site with seasonal highlights and order inquiry form | HTML, CSS, JavaScript |
 | HomeBound Aisha | Cleaning service site with pricing tiers and an accessible, validated enquiry form | HTML, CSS, JavaScript |
