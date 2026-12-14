@@ -44,64 +44,46 @@ honest about what works and what doesn't yet.
 
 <table>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 <a href="https://github.com/TYFSADIK/obs-polish"><img src="https://raw.githubusercontent.com/TYFSADIK/obs-polish/main/docs/img/social-preview.png" alt="Polish for OBS: before and after, skin smoothing, makeup, looks and background blur" /></a>
 
 **[Polish for OBS](https://github.com/TYFSADIK/obs-polish)**
 
-Free, open-source beauty and camera effects for OBS Studio: skin smoothing, foundation, soft light,
-makeup with eyeshadow, eyeliner, eyebrows and eye colour, face shaping (jaw, chin, nose, eyes, lips),
-17 colour looks, background blur or replacement and face-tracked stickers, with no watermark.
-Windows, macOS and Linux, in OBS 30 to 33, tested inside a real OBS on every platform.
+Free beauty and camera effects for OBS Studio: skin smoothing, makeup, face shaping, 17 looks and background blur, with no watermark. Windows, macOS and Linux.
 
-`C` `GPU shaders` `MediaPipe` `ONNX Runtime` `Apple Vision` `Direct3D 11` `Metal`
+`C` `GPU shaders` `MediaPipe` `ONNX Runtime`
 
 </td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 <a href="https://github.com/TYFSADIK/macstyle"><img src="https://raw.githubusercontent.com/TYFSADIK/macstyle/main/docs/screenshots/desktop.jpg" alt="macstyle: the same desktop in light and dark, with the app's menus in the top bar and the dock" /></a>
 
 **[macstyle](https://github.com/TYFSADIK/macstyle)**
 
-A macOS-like desktop for Fedora, Ubuntu and Debian (GNOME or KDE Plasma) and Windows in one command:
-a dock, the app's menus in the top bar, window buttons on the left, Quick Look, and a Dark Style that
-switches theme, icons, dock, terminal and wallpaper together. Any GNOME from 43 to 51 or KDE Plasma 6;
-on Windows, macOS icons and Mac shortcuts too. Every change saved and undone by one command. CI
-installs it on six GNOME and four KDE Plasma systems and on Windows, checks the result in a headless
-GNOME Shell or Plasma, and checks the uninstall brings every setting back.
+A macOS-like desktop for GNOME, KDE Plasma and Windows in one command: dock, top bar menus and Quick Look, all undone by one command.
 
-`Bash` `Python` `PowerShell` `GNOME Shell` `KDE Plasma` `WhiteSur` `systemd` `GitHub Actions`
+`Bash` `Python` `PowerShell` `GNOME Shell` `KDE Plasma`
 
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 <a href="https://github.com/TYFSADIK/daru"><img src="https://raw.githubusercontent.com/TYFSADIK/daru/main/docs/screenshot-world.png" alt="Daru's World view: a live 3D globe of flights, satellites and weather inside the SIEM" /></a>
 
 **[Daru](https://github.com/TYFSADIK/daru)**
 
-A self-hosted SIEM and home security console in one Go binary plus ClickHouse: pipe-language log
-search, dashboards, alerts, incident triage, syslog and packet capture, plus a live 3D World view
-behind its login, Wi-Fi analysis with 24 tools, 59 recon tools, AI agents on local models with a
-spending cap, and a control center that installs and updates everything. No cloud, no API keys.
+A self-hosted SIEM in one Go binary plus ClickHouse: log search, alerts, packet capture, a live 3D World view and AI agents on local models.
 
-`Go` `ClickHouse` `tshark` `Suricata` `Ollama` `Docker` `Linux` `Windows` `macOS`
+`Go` `ClickHouse` `tshark` `Suricata` `Ollama`
 
 </td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 <a href="https://model.tyfsadik.org/"><img src="https://tyfsadik.org/images/projects/model-vault.jpg" alt="Model Vault: the home page with the headline Open weights, one click away, a search box for every open model and the live vault showing what is hosted" /></a>
 
 **[Model Vault](https://model.tyfsadik.org/)** &nbsp;·&nbsp; [how I built it](https://tyfsadik.org/work/infrastructure/model-vault)
 
-A free mirror of open weight AI models that I host at model.tyfsadik.org: no account and no paywall,
-resumable downloads, a torrent with an HTTPS web seed for every model, SHA-256 checks against the
-publisher's files, a guide to which models fit your GPU, Mac or DGX Spark, install guides for every
-system, and an admin portal that pulls models from Hugging Face and NVIDIA's build catalog.
+A free mirror of open weight AI models that I host: resumable downloads, torrents, SHA-256 checks and a guide to what your hardware can run.
 
-`Python` `FastAPI` `SQLite` `nginx` `Cloudflare Tunnel` `BitTorrent` `aria2` `JavaScript`
+`Python` `FastAPI` `nginx` `BitTorrent`
 
 </td>
 </tr>
@@ -111,8 +93,7 @@ system, and an admin portal that pulls models from Hugging Face and NVIDIA's bui
 
 **[Mobile Chrome AdBlock](https://github.com/TYFSADIK/mobile-chrome-adblock)**
 
-Chrome on phones can't run ad blockers, so I built a way around it: about 400,000 ad and tracker
-domains blocked on-device, in Chrome and every other app.
+Chrome on phones can't run ad blockers, so I built a way around it: about 400,000 ad and tracker domains blocked on-device, in Chrome and every other app.
 
 `Kotlin` `Swift` `Go` `Android` `iOS` `Termux` `DNS-over-HTTPS`
 
@@ -122,8 +103,7 @@ domains blocked on-device, in Chrome and every other app.
 
 **[Canadian Defence Hardware Program](https://github.com/TYFSADIK/defence-hardware-program)**
 
-23 open-source sensor, robotics and security builds, each one built against a real, published
-Canadian defence requirement.
+23 open-source sensor, robotics and security builds, each one built against a real, published Canadian defence requirement.
 
 `Passive radar` `Hydrophones` `LoRa mesh` `ROS 2` `Thermal drones`
 
