@@ -91,6 +91,21 @@ spending cap, and a control center that installs and updates everything. No clou
 </td>
 </tr>
 <tr>
+<td colspan="2" valign="top">
+<a href="https://model.tyfsadik.org/"><img src="https://tyfsadik.org/images/projects/model-vault.jpg" alt="Model Vault: the home page with the headline Open weights, one click away, a search box for every open model and the live vault showing what is hosted" /></a>
+
+**[Model Vault](https://model.tyfsadik.org/)** &nbsp;·&nbsp; [how I built it](https://tyfsadik.org/work/infrastructure/model-vault)
+
+A free mirror of open weight AI models that I host at model.tyfsadik.org: no account and no paywall,
+resumable downloads, a torrent with an HTTPS web seed for every model, SHA-256 checks against the
+publisher's files, a guide to which models fit your GPU, Mac or DGX Spark, install guides for every
+system, and an admin portal that pulls models from Hugging Face and NVIDIA's build catalog.
+
+`Python` `FastAPI` `SQLite` `nginx` `Cloudflare Tunnel` `BitTorrent` `aria2` `JavaScript`
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/TYFSADIK/mobile-chrome-adblock"><img src="https://raw.githubusercontent.com/TYFSADIK/mobile-chrome-adblock/main/docs/img/banner.png" alt="Mobile Chrome AdBlock" /></a>
 
@@ -262,6 +277,7 @@ vLLM reads event types right 92.4% of the time against 64.8% for keyword rules.
 
 | Project | What it is | Stack |
 | --- | --- | --- |
+| [Model Vault: Open AI Model Mirror](https://tyfsadik.org/work/infrastructure/model-vault) | A free mirror of open weight AI models at [model.tyfsadik.org](https://model.tyfsadik.org/): a managed download queue from Hugging Face, torrents with a web seed, SHA-256 checks, a hardware and VRAM guide, install guides and an admin portal | Python, FastAPI, SQLite, nginx, aria2 |
 | [7-Node Bare-Metal Kubernetes Cluster](https://tyfsadik.org/work/infrastructure/kubernetes-infrastructure.html) | Production K8s on 3 desktops and 4 laptops: VLAN-segmented networking, NetworkPolicy, MetalLB, 3x-replicated Longhorn storage, full observability | Kubernetes, Calico, MetalLB, Longhorn, Prometheus, Grafana |
 | [Proxmox VE Zero-Trust Private Cloud](https://tyfsadik.org/work/infrastructure/proxmox-zero-trust.html) | 3-node HA cluster on Ceph, four trust-tiered VLANs, zero public ingress via Cloudflare Tunnel with Tailscale fallback | Proxmox VE, Ceph, Cloudflare Tunnel, Tailscale, ZFS |
 | [TYF-AI: Local AI Security Platform](https://tyfsadik.org/work/infrastructure/tyf-ai-platform.html) | Hardened llama.cpp and CUDA inference behind authenticated Caddy, per-model Firejail sandboxing, pinned weights; 50+ concurrent queries under 2 s | llama.cpp, CUDA, Caddy, Firejail |
@@ -289,6 +305,7 @@ vLLM reads event types right 92.4% of the time against 64.8% for keyword rules.
 | Cloud Storage | Nextcloud, MariaDB, Docker | `cloud.tyfsadik.org` |
 | Photo Management | Immich, PostgreSQL, ML face recognition | `photo.tyfsadik.org` |
 | Wiki Mirror | Kiwix, full Wikipedia mirror | `wiki.tyfsadik.org` |
+| Model Vault | Open weight AI model mirror, FastAPI, nginx, torrents | `model.tyfsadik.org` |
 | DNS | Pi-hole and Unbound, recursive resolution | Internal |
 | Email | Postfix, Dovecot and DKIM | `@tyfsadik.org` |
 | OSINT Dashboard | FastAPI with 22 security tools | `osint.tyfsadik.org` |
