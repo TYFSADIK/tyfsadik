@@ -36,7 +36,7 @@ honest about what works and what doesn't yet.
 <img src="https://img.shields.io/badge/Defence_Builds-23-bb9af7?style=for-the-badge&labelColor=1a1b26" alt="23 defence builds" />
 <img src="https://img.shields.io/badge/DND_Project_Testbeds-8-f7768e?style=for-the-badge&labelColor=1a1b26" alt="8 DND project testbeds" />
 <img src="https://img.shields.io/badge/Lab_Writeups-116-7aa2f7?style=for-the-badge&labelColor=1a1b26" alt="116 labs" />
-<img src="https://img.shields.io/badge/Self_Hosted_Services-9-e0af68?style=for-the-badge&labelColor=1a1b26" alt="9 self hosted services" />
+<img src="https://img.shields.io/badge/Self_Hosted_Services-10-e0af68?style=for-the-badge&labelColor=1a1b26" alt="10 self hosted services" />
 
 </div>
 
@@ -106,6 +106,20 @@ Chrome on phones can't run ad blockers, so I built a way around it: about 400,00
 23 open-source sensor, robotics and security builds, each one built against a real, published Canadian defence requirement.
 
 `Passive radar` `Hydrophones` `LoRa mesh` `ROS 2` `Thermal drones`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://earth.tyfsadik.org/"><img src="https://tyfsadik.org/images/projects/living-earth.jpg" alt="Living Earth: the hero flying in a red cape over Dubai, with the real coastline, parks and skyscrapers built from map data" /></a>
+</td>
+<td width="50%" valign="top">
+
+**[Living Earth](https://earth.tyfsadik.org/)** &nbsp;·&nbsp; [how I built it](https://tyfsadik.org/work/games/living-earth)
+
+An open-world game in the browser set on the real Earth: real streets, buildings, terrain, sun and weather, live planes, buses and trains you can ride, driving, building and superhero flight, on computers and phones.
+
+`JavaScript` `Three.js` `WebGL` `OpenStreetMap` `Node.js` `GTFS Realtime`
 
 </td>
 </tr>
@@ -286,6 +300,7 @@ vLLM reads event types right 92.4% of the time against 64.8% for keyword rules.
 | Photo Management | Immich, PostgreSQL, ML face recognition | `photo.tyfsadik.org` |
 | Wiki Mirror | Kiwix, full Wikipedia mirror | `wiki.tyfsadik.org` |
 | Model Vault | Open weight AI model mirror, FastAPI, nginx, torrents | `model.tyfsadik.org` |
+| Living Earth | Open-world browser game on the real Earth, static site plus a Node.js live-data relay | `earth.tyfsadik.org` |
 | DNS | Pi-hole and Unbound, recursive resolution | Internal |
 | Email | Postfix, Dovecot and DKIM | `@tyfsadik.org` |
 | OSINT Dashboard | FastAPI with 22 security tools | `osint.tyfsadik.org` |
@@ -302,6 +317,7 @@ vLLM reads event types right 92.4% of the time against 64.8% for keyword rules.
 | [GateArch](https://github.com/TYFSADIK/gatearch) | Student portal and course-management system with full CRUD and authentication | PHP, MySQL |
 | [TaxGlobe](https://github.com/TYFSADIK/taxglobe) | Multi-jurisdiction tax calculator with real-time federal and provincial breakdowns | JavaScript |
 | [Wonder Learning](https://github.com/TYFSADIK/wonder-learning) | E-learning platform with course listings and embedded video | JavaScript |
+| [Living Earth](https://earth.tyfsadik.org/) | Open-world game in the browser on the real planet: OpenStreetMap streets and buildings, real sun and weather, live aircraft, buses, trams, trains and bike share you can ride, five vehicles, building and superhero flight, with touch controls for phones ([write-up](https://tyfsadik.org/work/games/living-earth)) | JavaScript, Three.js, Web Workers, Node.js |
 | [Depot Gato](https://github.com/TYFSADIK/depot-gato) | 2D tower defense game in Godot with wave spawning and pixel art | Godot, GDScript |
 | [Crown Shisha](https://crownshisha.ca/) | 17-page site for a Toronto shisha catering business: flavour menu, package planner, booking form, video, schema.org data and llms.txt for AI assistants ([write-up](https://tyfsadik.org/work/web-development/crown-shisha), [source](https://github.com/TYFSADIK/crown-shisha)) | Python, HTML, CSS, JavaScript |
 | [GTA High Glass](https://github.com/TYFSADIK/GTA_High_glass) | Glass and glazing contractor site with a filterable project gallery and quote form | HTML, CSS Grid |
